@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "langroid-multi-agent-assistant"
+version = "0.1.0"
+description = "Multi-agent document search, summarization and reporting"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["langroid>=0.25.0", "python-dotenv>=1.0.0", "pytest>=8.0.0"]
+[tool.setuptools]
+py-modules = ["file_tools", "file_search_agent", "file_summarizer_agent", "search_tool", "summarizer_tool", "multi_agent_assistant"]
+[tool.pytest.ini_options]
+testpaths = ["tests"]
